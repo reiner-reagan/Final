@@ -217,3 +217,17 @@
   transform: scale(1.15);
   transform-origin: center bottom;
 }
+
+/* Item titles that link to a detail page */
+.item-card__link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.item-card__link:hover,
+.item-card__link:focus-visible {
+  color: var(--cream);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}

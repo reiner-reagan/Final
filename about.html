@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valorant Cafe | About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manjari:wght@700&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+  <div class="page-scaler">
+    <div class="page about-page">
+
+      <!-- Header -->
+      <header class="site-header">
+        <a class="logo logo--subpage" href="index.html" aria-label="Valorant Cafe home">
+          <span class="logo__img"><img src="assets/shared/logo.png" alt="Valorant Cafe logo"></span>
+        </a>
+        <nav class="site-header__nav" aria-label="Main">
+          <a class="nav-btn nav-btn--small" href="menu-drinks.html">MENU</a>
+          <a class="nav-btn nav-btn--small" href="about.html" aria-current="page">ABOUT</a>
+          <a class="nav-btn nav-btn--small" href="contact.html">CONTACT</a>
+        </nav>
+        <a class="cart-link" href="cart.html" aria-label="Shopping cart">
+          <img src="assets/menu/cart-icon.png" alt="">
+        </a>
+      </header>
+      <img class="header-border" src="assets/menu/header-border.svg" width="1411" height="227.657" alt="">
+
+      <!-- Banner -->
+      <img class="banner-bg" src="assets/about/banner-bg.jpg" alt="">
+      <img class="poster" src="assets/about/poster.jpg" alt="Valorant Pop-Up Cafe poster: June 1–30, 8:00 AM – 1:00 AM at About Time Cafe, 3287 Wilshire Blvd B, Los Angeles">
+
+      <img class="website-border" src="assets/about/website-border.svg" width="1409" height="2752" alt="">
+
+      <!-- Red info panel -->
+      <div class="info-panel"></div>
+
+      <h2 class="dark-label location-label">OUR LOCATION</h2>
+      <div class="map-card"></div>
+      <p class="map-address">3287 Wilshire Blvd B, Los Angeles, CA 90010</p>
+      <div class="map" id="map" role="region" aria-label="Map showing Valorant Cafe at 3287 Wilshire Blvd B, Los Angeles"></div>
+      <img class="map-border" src="assets/about/map-border.svg" width="588" height="581.137" alt="">
+
+      <img class="dates" src="assets/about/dates.jpg" alt="Event schedule: June 6 and 28 Perler Craft, June 7 Perler Craft, June 13 and 14 1v1 Duel Station, June 20 and 21 3D Bot Aim Challenge, June 27 Cosplay Meetup">
+
+      <h1 class="about-title">About Valorant Cafe</h1>
+      <div class="about-text">
+        <p>We strive for a unique and catered experience can make the little moments more memorable. Themed drinks and snacks based on your favorite agents make the experience more enjoyable and makes you wanna try a little bit of everything! Taste a little of your favorite game and even get some little goodies when you purchase!</p>
+        <p>With this small Pop Up cafe we wanted to bring together gamers alike to create closer bonds in the community and bring a smile to people’s faces. Everywhere you turn you get to see something from the world of VALORANT and grow closer to this amazing experience. Enjoy photo ops, arcade/gaming stations, and weekly freebies too! Come dressed up and try each unique flavor and join the team!</p>
+      </div>
+      <img class="radiant" src="assets/about/radiant.png" alt="">
+
+      <p class="cta">
+        <span class="cta__question">What are you waiting for?</span>
+        <span class="cta__answer">Come in now!</span>
+      </p>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer__text">
+          <div class="footer__group">
+            <p>Visit Us!</p>
+            <p>3287 Wilshire Blvd B, Los Angeles, CA 90010</p>
+          </div>
+          <div class="footer__group">
+            <p>Follow us Online</p>
+            <div class="footer__social">
+              <a href="#" aria-label="TikTok"><img src="assets/shared/tiktok.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Twitter"><img src="assets/shared/twitter.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Instagram"><img src="assets/shared/instagram.svg" width="30" height="30" alt=""></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/scale.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

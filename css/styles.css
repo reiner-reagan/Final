@@ -17,6 +17,7 @@ html, body {
 }
 
 img { display: block; max-width: none; }
+[hidden] { display: none !important; }
 
 /* The designs are drawn on a 1440px canvas. scale.js shrinks the
    whole page to fit narrower windows so the collage stays intact. */
@@ -110,6 +111,33 @@ img { display: block; max-width: none; }
 .cart-link img { width: 100%; height: 100%; object-fit: cover; }
 .cart-link:hover,
 .cart-link:focus-visible { transform: scale(1.08); }
+
+/* Item count bubble on the cart icon (added by js/cart.js) */
+.cart-badge {
+  position: absolute;
+  left: 72px; top: -5px;
+  min-width: 34px; height: 34px;
+  padding: 0 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--cream);
+  border-radius: 17px;
+  background: #9b1930;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 18px;
+  color: #fffcf8;
+}
+.cart-badge[hidden] { display: none; }
+
+@keyframes cart-bump {
+  0%, 100% { transform: scale(1); }
+  40% { transform: scale(1.18) rotate(-6deg); }
+  70% { transform: scale(0.95) rotate(3deg); }
+}
+.cart-link.is-bumped { animation: cart-bump 0.45s ease; }
 
 /* Footer */
 .footer {

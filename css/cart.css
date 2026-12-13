@@ -1,0 +1,282 @@
+/* Shopping cart page: matches the Figma "Shopping cart" frame.
+   Header + footer styles come from styles.css / item.css. */
+
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 44px 96px 64px;
+  margin-top: 258px; /* height of the header */
+  min-height: 622px;
+}
+
+/* Heading */
+.cart__heading { display: flex; flex-direction: column; align-items: flex-start; gap: 17px; }
+.continue-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 13px;
+  border-radius: 4px;
+  background: #9b1930;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: #fffcf8;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+.continue-btn span { font-size: 19px; transition: transform 0.15s ease; }
+.continue-btn:hover { background: #7f1427; }
+.continue-btn:hover span { transform: translateX(-3px); }
+
+.cart__title-row { display: flex; align-items: center; gap: 22px; padding-left: 3px; }
+.cart__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 68px;
+  line-height: 72px;
+  letter-spacing: -0.65px;
+  color: #fffcf8;
+}
+.cart__count,
+.cart-items__head,
+.line__kind {
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+}
+.cart__count {
+  padding: 7px 13px;
+  border-radius: 4px;
+  background: #272727;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 1.1px;
+  color: #fffcf8;
+}
+
+/* Body: items + summary */
+.cart__body { display: flex; align-items: stretch; gap: 24px; }
+
+.cart-items {
+  flex: 1;
+  min-width: 0;
+  align-self: flex-start;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fffcf8;
+}
+.cart-items__head,
+.line {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 26px;
+}
+.cart-items__head {
+  background: var(--cream);
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 1.3px;
+  color: #272727;
+}
+.col-item { flex: 1; }
+.col-qty { width: 130px; text-align: center; }
+.col-total { width: 92px; text-align: right; }
+
+.cart-items__list { list-style: none; }
+.line { padding: 23px 26px; }
+.line + .line { border-top: 1px solid #ddd4cd; }
+.line.is-leaving { animation: line-out 0.25s ease forwards; }
+@keyframes line-out { to { opacity: 0; transform: translateX(-20px); } }
+
+.line__info { flex: 1; min-width: 0; display: flex; align-items: center; gap: 17px; }
+.line__thumb {
+  flex: 0 0 112px;
+  height: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: #ffe1d9;
+}
+.line__thumb--food { background: #f1e3ed; }
+.line__thumb img { width: 94px; height: 94px; object-fit: contain; }
+.line__text { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.line__kind { font-size: 12px; line-height: 16px; letter-spacing: 1.15px; color: #9b1930; }
+.line__name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 25px;
+  color: #272727;
+  text-decoration: none;
+}
+.line__name:hover { color: #9b1930; text-decoration: underline; }
+.line__each { font-family: "Inter", sans-serif; font-size: 14px; line-height: 19px; color: #5b5450; }
+
+.line__qty { width: 130px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.stepper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd4cd;
+  border-radius: 5px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: #272727;
+}
+.stepper button {
+  width: 41px; height: 40px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 20px;
+  line-height: 22px;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.stepper button:hover:not(:disabled) { background: var(--cream); }
+.stepper button:disabled { color: #c4bbb6; cursor: not-allowed; }
+.stepper output { width: 42px; text-align: center; font-size: 15px; line-height: 22px; }
+.line__remove {
+  border: 0;
+  background: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 17px;
+  color: #9b1930;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.line__remove:hover { color: #272727; }
+
+.line__total {
+  width: 92px;
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  color: #272727;
+}
+
+/* Empty cart */
+.cart-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 56px 26px;
+  text-align: center;
+}
+.cart-empty[hidden] { display: none; }
+.cart-empty__title { font-family: var(--font-display); font-size: 28px; color: #272727; }
+.cart-empty__text { font-family: "Inter", sans-serif; font-size: 16px; color: #5b5450; }
+.cart-empty__actions { display: flex; gap: 12px; margin-top: 10px; }
+.cart-empty__btn {
+  padding: 12px 20px;
+  border-radius: 5px;
+  background: #272727;
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: #fffcf8;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.cart-empty__btn:hover { background: var(--red); transform: translateY(-2px); }
+
+/* Order summary */
+.summary {
+  flex: 0 0 386px;
+  min-height: 258px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 27px 30px;
+  border-radius: 10px;
+  background: #272727;
+  color: #fffcf8;
+  font-family: "Inter", sans-serif;
+}
+.summary__top { display: flex; flex-direction: column; gap: 22px; }
+.summary__title { font-family: var(--font-display); font-weight: 400; font-size: 25px; line-height: 31px; letter-spacing: 0.1px; }
+.summary__rows { display: flex; flex-direction: column; gap: 10px; }
+.summary__row { display: flex; align-items: center; justify-content: space-between; font-size: 16px; line-height: 22px; }
+.summary__row strong { font-weight: 600; }
+.summary__muted { font-size: 14px; color: #ded4d0; }
+.summary__bottom { display: flex; flex-direction: column; gap: 17px; }
+.summary__divider { height: 1px; background: #655b58; }
+.summary__total { display: flex; align-items: center; justify-content: space-between; }
+.summary__total span { font-weight: 600; font-size: 16px; line-height: 24px; }
+.summary__total strong { font-family: var(--font-display); font-weight: 400; font-size: 32px; line-height: 38px; }
+
+.checkout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 5px;
+  background: #ffc5c2;
+  color: #272727;
+  font-family: var(--font-display);
+  font-size: 21px;
+  line-height: 26px;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.checkout-btn span:last-child { font-family: "Inter", sans-serif; font-weight: 600; font-size: 23px; transition: transform 0.15s ease; }
+.checkout-btn:hover:not(:disabled) { background: #ffffff; }
+.checkout-btn:hover:not(:disabled) span:last-child { transform: translateX(4px); }
+.checkout-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* After checkout */
+.order-placed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 64px 26px;
+  border-radius: 10px;
+  background: #fffcf8;
+  text-align: center;
+}
+.order-placed[hidden] { display: none; }
+.order-placed__title { font-family: var(--font-display); font-size: 40px; color: #9b1930; }
+.order-placed__text { max-width: 560px; font-family: "Inter", sans-serif; font-size: 18px; line-height: 27px; color: #5b5450; }
+.order-placed .cart-empty__btn { margin-top: 8px; }
+
+/* Undo message (sits outside the scaled page so it stays readable) */
+.undo-toast {
+  position: fixed;
+  left: 50%; bottom: 24px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 14px 12px 20px;
+  border-radius: 8px;
+  background: #272727;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: #fffcf8;
+  z-index: 10;
+}
+.undo-toast[hidden] { display: none; }
+.undo-toast button {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--red);
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: #fffcf8;
+  cursor: pointer;
+}
+.undo-toast button:hover { background: #dd3b50; }

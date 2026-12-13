@@ -1,0 +1,185 @@
+/* About page: positions match the Figma "About" frame (1440 x 3023) */
+.about-page {
+  height: 3023px;
+  background: var(--white);
+}
+.about-page > * { position: absolute; }
+
+.header-border { left: 15px; top: 13.51px; width: 1411px; height: 227.657px; pointer-events: none; }
+
+/* Banner */
+.banner-bg {
+  left: 0; top: 258px;
+  width: 1440px; height: 810px;
+  object-fit: cover;
+  opacity: 0.51;
+}
+.poster {
+  left: 71px; top: 308px;
+  width: 570px; height: 710px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.website-border { left: 17px; top: 241px; width: 1409px; height: 2752px; pointer-events: none; }
+
+/* Red panel */
+.info-panel {
+  left: 28px; top: 1121px;
+  width: 1383px; height: 1603px;
+  border-radius: 19px;
+  background: var(--red);
+  box-shadow: inset 0 0 30px 13px rgba(0, 0, 0, 0.25);
+}
+
+/* Dark label box (same style as the menu title) */
+.dark-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 83px;
+  border-radius: 10px;
+  background: #272727;
+  box-shadow: inset 0 0 11px 6px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 55px;
+  line-height: 1;
+  color: var(--white);
+}
+.location-label { left: 122px; top: 1201px; width: 553px; }
+
+/* Map card */
+.map-card {
+  left: 96px; top: 1317px;
+  width: 600px; height: 600px;
+  border-radius: 2px;
+  background: var(--white);
+  box-shadow: 0 5px 18px 15px rgba(0, 0, 0, 0.25);
+}
+.map-address {
+  left: 126px; top: 1349px;
+  width: 521px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--black);
+}
+.map {
+  left: 126px; top: 1403px;
+  width: 540px; height: 483px;
+  border: 0;
+  background: #d9d9d9;
+}
+/* --- Map colors ---
+   Tint the street tiles toward the cafe's cream + red palette. */
+.map .map-tiles-base   { filter: grayscale(1) sepia(0.18) brightness(0.96); }      /* cream */
+.map .leaflet-container,
+.map.leaflet-container { background: var(--cream); font-family: var(--font-display); }
+
+/* Red pin */
+.map-pin { background: none; border: 0; }
+.map-pin__dot {
+  position: absolute;
+  left: 3px; top: 0;
+  width: 30px; height: 30px;
+  border-radius: 50% 50% 50% 0;
+  background: var(--red);
+  border: 3px solid #272727;
+  transform: rotate(-45deg);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+}
+.map-pin__dot::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 9px; height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: var(--cream);
+}
+
+/* Popup */
+.map .leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  background: #272727;
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.map .leaflet-popup-tip { background: #272727; }
+.map .leaflet-popup-content { margin: 14px 18px; display: flex; flex-direction: column; gap: 6px; }
+.map .leaflet-popup-close-button { color: var(--cream); }
+.map-popup__title { font-family: var(--font-display); font-weight: 400; font-size: 18px; color: var(--red); white-space: nowrap; }
+.map-popup__address { font-family: var(--font-body); font-weight: 700; font-size: 13px; line-height: 1.3; }
+.map .map-popup__link {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: var(--red);
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--white);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+.map .map-popup__link:hover { background: #dd3b50; }
+
+/* Zoom buttons */
+.map .leaflet-bar { border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3); }
+.map .leaflet-bar a {
+  background: #272727;
+  color: var(--white);
+  border-bottom-color: #3d3d3d;
+  font-family: var(--font-display);
+}
+.map .leaflet-bar a:hover { background: var(--red); color: var(--white); }
+
+.map .leaflet-control-attribution { background: rgba(235, 231, 226, 0.85); font-family: sans-serif; }
+.map .leaflet-control-attribution a { color: #a21932; }
+
+.map-border { left: 103px; top: 1326.01px; width: 588px; height: 581.137px; pointer-events: none; }
+
+.dates {
+  left: 768px; top: 1201px;
+  width: 570px; height: 710px;
+  object-fit: cover;
+  box-shadow: 0 5px 18px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* About text */
+.about-title {
+  left: 96px; top: 2011px;
+  width: 592px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 55px;
+  line-height: 1.2;
+  color: var(--white);
+}
+.about-text {
+  left: 96px; top: 2110px;
+  width: 773px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--black);
+}
+.about-text p + p { margin-top: 1.2em; }
+
+.radiant { left: 994px; top: 2044px; width: 328px; height: 328px; object-fit: cover; }
+
+/* Call to action */
+.cta {
+  left: 334px; top: 2490px;
+  width: 750px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-display);
+  line-height: 1.2;
+  text-align: center;
+}
+.cta__question { font-size: 55px; color: var(--white); }
+.cta__answer { font-size: 64px; color: var(--black); }
+
+.about-page .footer { left: 33px; top: 2767px; }

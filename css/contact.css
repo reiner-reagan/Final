@@ -1,0 +1,144 @@
+/* Contact page: positions match the Figma "Contact page with form" frame (1440 x 1534) */
+.contact-page {
+  height: 1534px;
+  background: var(--white);
+}
+.contact-page > * { position: absolute; }
+
+/* Background layers */
+.contact-bg {
+  left: -243px; top: 258px;
+  width: 1756px; height: 988px;
+  object-fit: cover;
+  opacity: 0.51;
+}
+.red-band { left: 1px; top: 1245px; width: 1439px; height: 289px; background: var(--red); }
+.bg-shape { left: -21px; top: 530.59px; width: 1467px; height: 1141.8px; }
+.header-border { left: 15px; top: 13.51px; width: 1411px; height: 227.657px; pointer-events: none; }
+.website-border { left: 17px; top: 280px; width: 1409px; height: 1238.52px; pointer-events: none; }
+
+.contact-title {
+  left: 654px; top: 342px;
+  width: 502.711px; height: 83px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #272727;
+  box-shadow: inset 0 0 11px 6px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 55px;
+  line-height: 1;
+  color: var(--white);
+}
+
+/* Card + inner panel */
+.form-card {
+  left: 439px; top: 472px;
+  width: 932px; height: 705px;
+  border-radius: 2px;
+  background: var(--white);
+  box-shadow: 0 5px 18px 15px rgba(0, 0, 0, 0.25);
+}
+.form-border { left: 449.87px; top: 482.93px; width: 912.253px; height: 682.486px; pointer-events: none; }
+
+.contact-form {
+  left: 485px; top: 509px;
+  width: 840px; height: 631px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+  padding: 34px 48px;
+  border-radius: 2px;
+  background: #fbf9f6;
+  font-family: var(--font-body);
+  color: #252222;
+}
+
+.contact-form__intro { display: flex; flex-direction: column; gap: 9px; }
+.contact-form__accent { display: block; width: 42px; height: 3px; background: #b92332; }
+.contact-form__heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 42px;
+  color: #252222;
+}
+.contact-form__lead { font-weight: 400; font-size: 21px; line-height: 28px; color: #5a514e; }
+
+.contact-form__fields { display: flex; flex-direction: column; gap: 22px; }
+.contact-form__row { display: flex; gap: 20px; }
+.contact-form__row .field { flex: 1; min-width: 0; }
+
+.field { position: relative; display: flex; flex-direction: column; gap: 8px; }
+.field label { font-weight: 700; font-size: 19px; line-height: 22px; }
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0 16px;
+  border: 1px solid #9e9390;
+  border-radius: 3px;
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 24px;
+  color: #252222;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.field input { height: 56px; padding-top: 4px; }
+.field textarea { height: 164px; padding-top: 16px; resize: none; }
+.field input::placeholder,
+.field textarea::placeholder { color: #5a514e; opacity: 1; }
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #b92332;
+  box-shadow: 0 0 0 3px rgba(185, 35, 50, 0.18);
+}
+.field .optional { font-weight: 400; color: #5a514e; }
+
+/* Error text floats under the field so the layout doesn't jump */
+.contact-form .field-error {
+  position: absolute;
+  left: 0; top: 100%;
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 16px;
+  color: #b92332;
+}
+
+.contact-form__actions { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+
+/* ---- Required by the class contact form (STUDENT-AI-GUIDE.md) ---- */
+/* Hide the spam trap off-screen. Do not use display:none on the input itself. */
+.contact-form .hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.contact-form [aria-invalid="true"] { border-color: #b92332; outline-color: #b92332; }
+.contact-form .form-status { font-size: 17px; line-height: 22px; color: #5a514e; }
+.contact-form .form-status.is-success { color: #1b5e20; }
+.contact-form .form-status.is-error   { color: #b92332; }
+.contact-form button[disabled] { opacity: 0.6; cursor: progress; }
+.contact-form__submit {
+  padding: 17px 26px 15px;
+  border: 0;
+  border-radius: 4px;
+  background: #b92332;
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0.55px;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.contact-form__submit:hover,
+.contact-form__submit:focus-visible { background: #9c1c29; transform: translateY(-2px); outline: none; }
+
+.contact-page .footer { left: 34px; top: 1302px; }

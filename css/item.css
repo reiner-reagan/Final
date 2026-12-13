@@ -1,0 +1,224 @@
+/* Item detail page: matches the Figma "Item detail · Sage’s Revive Refresher" frame */
+.item-page { background: #dd3b50; }
+
+.site-header__border {
+  position: absolute;
+  left: 15px; top: 13.51px;
+  width: 1411px; height: 227.657px;
+  pointer-events: none;
+}
+
+.item-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 50px 96px 64px;
+  margin-top: 258px; /* height of the header */
+}
+
+.back-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fffcf8;
+  text-decoration: none;
+}
+.back-link span { font-size: 22px; line-height: 26px; transition: transform 0.15s ease; }
+.back-link:hover { text-decoration: underline; }
+.back-link:hover span { transform: translateX(-4px); }
+
+/* Product card */
+.product {
+  display: flex;
+  width: 100%;
+  height: 580px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fffcf8;
+  box-shadow: 0 12px 32px rgba(61, 4, 14, 0.26);
+}
+
+.product__art {
+  position: relative;
+  flex: 0 0 560px;
+  background: #f94c59;
+  overflow: hidden;
+}
+.product__art > * { position: absolute; }
+.product__backdrop { left: 76px; top: 82px; width: 414px; height: 414px; }
+.product__keyline {
+  left: 20px; top: 20px;
+  width: 520px; height: 540px;
+  border: 1px solid rgba(255, 245, 237, 0.7);
+}
+.product__brand,
+.product__caption {
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+  line-height: 20px;
+  color: #272727;
+  white-space: pre;
+}
+.product__brand { left: 40px; top: 39px; font-size: 15px; letter-spacing: 1.55px; }
+.product__number {
+  left: 477px; top: 35px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 38px;
+  color: #272727;
+}
+/* Default (drink) placement; food items override below */
+.product__photo { left: 165px; top: 46px; width: 320px; height: 479px; object-fit: contain; }
+.product__agent { left: 40px; top: 226px; height: 300px; overflow: hidden; }
+.product__agent img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.product__caption {
+  left: 40px; top: 531px;
+  width: 480px; height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.product__details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48px 56px;
+}
+.product__intro { display: flex; flex-direction: column; gap: 14px; }
+.product__category {
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 1.7px;
+  color: #a21932;
+  white-space: pre;
+}
+.product__name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 61px;
+  line-height: 63px;
+  letter-spacing: -0.6px;
+  color: #272727;
+}
+.product__description {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+  color: #55504c;
+}
+
+.product__ingredients { display: flex; flex-direction: column; gap: 10px; }
+.product__label {
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1.4px;
+  color: #272727;
+}
+/* Smaller name for items with long names */
+.product__name--long { font-size: 48px; line-height: 52px; }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; }
+.tag-list li { white-space: nowrap; }
+.tag-list li {
+  padding: 7px 14px;
+  border-radius: 4px;
+  background: var(--cream);
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  color: #272727;
+}
+
+.product__purchase {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #d8d0c9;
+}
+.product__price { display: flex; flex-direction: column; gap: 2px; }
+.product__price-label {
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 1.5px;
+  color: #55504c;
+}
+.product__price-value {
+  font-family: var(--font-display);
+  font-size: 38px;
+  line-height: 44px;
+  color: #272727;
+}
+.product__add {
+  flex: 1;
+  height: 64px;
+  border: 0;
+  border-radius: 6px;
+  background: #272727;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0.3px;
+  color: #fffcf8;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.product__add:hover,
+.product__add:focus-visible { background: #3d3d3d; transform: translateY(-2px); }
+.product__add.is-added { background: var(--black); }
+
+/* ---------- Per-item artwork ----------
+   Agent crops reuse the ones from the menu cards, scaled to ~300px tall. */
+
+/* Drinks */
+.art--sage .product__agent { left: 57px; top: 238px; width: 139px; height: 288px; }
+.art--sage .product__agent img { inset: auto; left: -65.22%; top: -10.49%; width: 252.46%; height: 110.5%; }
+
+.art--brim .product__agent { width: 168px; }
+
+.art--gekko .product__agent { left: 30px; width: 194px; }
+.art--gekko .product__agent img { inset: auto; left: -36.77%; top: 0; width: 169.82%; height: 100%; }
+
+.art--fade .product__agent { width: 178px; }
+.art--fade .product__agent img { inset: auto; left: -42.89%; top: -0.03%; width: 185.54%; height: 100.06%; }
+
+.art--reyna .product__agent { width: 166px; }
+
+/* Food: wider photos, centred in the circle */
+.art--food .product__photo { left: 150px; top: 110px; width: 360px; height: 360px; }
+
+.art--clove .product__agent { width: 159px; }
+
+.art--jett .product__agent { width: 171px; }
+.art--jett .product__agent img { inset: auto; left: -69.42%; top: -8.75%; width: 210.31%; height: 108.75%; }
+
+.art--yoru .product__agent { left: 30px; width: 196px; }
+
+.art--chamber .product__agent { left: 50px; width: 121px; }
+
+.art--omen .product__agent { width: 187px; }
+
+/* Footer sits in a 248px-tall band */
+.item-page__footer { position: relative; height: 248px; }
+.item-page__footer .footer { left: 33px; top: 0; }
