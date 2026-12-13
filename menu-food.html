@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valorant Cafe | Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@700&family=Ruda:wght@900&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+  <div class="page-scaler">
+    <div class="page menu-page menu-page--food">
+
+      <!-- Header -->
+      <header class="site-header">
+        <a class="logo logo--subpage" href="index.html" aria-label="Valorant Cafe home">
+          <span class="logo__img"><img src="assets/shared/logo.png" alt="Valorant Cafe logo"></span>
+        </a>
+        <nav class="site-header__nav" aria-label="Main">
+          <a class="nav-btn nav-btn--small" href="menu-drinks.html" aria-current="page">MENU</a>
+          <a class="nav-btn nav-btn--small" href="about.html">ABOUT</a>
+          <a class="nav-btn nav-btn--small" href="contact.html">CONTACT</a>
+        </nav>
+        <a class="cart-link" href="cart.html" aria-label="Shopping cart">
+          <img src="assets/menu/cart-icon.png" alt="">
+        </a>
+      </header>
+
+      <img class="bg-shape" src="assets/menu/food-bg.svg" width="1333" height="1829.82" alt="">
+      <img class="header-border" src="assets/menu/header-border.svg" width="1411" height="227.657" alt="">
+      <img class="website-border" src="assets/menu/website-border.svg" width="1409" height="2349.36" alt="">
+
+      <!-- Menu title + tabs -->
+      <h1 class="menu-title">MENU</h1>
+      <nav class="menu-tabs" aria-label="Menu sections">
+        <a class="menu-tab" href="menu-drinks.html">DRINKS</a>
+        <a class="menu-tab is-current" href="menu-food.html" aria-current="page">FOOD</a>
+      </nav>
+
+      <!-- Food cards -->
+      <article class="item-card card--clove">
+        <h2 class="item-card__title">CLOVE’S PICK-ME-UP SUGAR COOKIE</h2>
+        <p class="item-card__ingredients">//  EGGS, BUTTER, SUGAR, FLOUR,
+      CHOCOLATE</p>
+        <p class="item-card__price">$8</p>
+        <button class="add-to-cart" type="button" data-item="Clove’s Pick-Me-Up Sugar Cookie">ADD TO CART</button>
+        <img class="item-card__product" src="assets/menu/clove-cookie.png" alt="Clove’s Pick-Me-Up Sugar Cookie">
+        <div class="item-card__agent"><img src="assets/menu/clove.png" alt="Clove"></div>
+      </article>
+
+      <article class="item-card card--jett">
+        <h2 class="item-card__title">JETT’E CLOUDBURST WITH A CHANCE OF KIMBAP</h2>
+        <p class="item-card__ingredients">//  SLICED RIBEYE, SWEET SOY SAUCE
+      MARINADE, ONION, GARLIC,
+      FURIKAKE RICE</p>
+        <p class="item-card__price">$8</p>
+        <button class="add-to-cart" type="button" data-item="Jett’e Cloudburst With a Chance of Kimbap">ADD TO CART</button>
+        <img class="item-card__product" src="assets/menu/kimbap.png" alt="Jett’e Cloudburst kimbap">
+        <div class="item-card__agent"><img src="assets/menu/jett.png" alt="Jett"></div>
+      </article>
+
+      <article class="item-card card--yoru">
+        <h2 class="item-card__title">YORU’S DIMENSIONAL DELIGHT</h2>
+        <p class="item-card__ingredients">//  SALMON, MAYO, SRIRACHA, GREEN
+      ONION, FURIKAKE RICE</p>
+        <p class="item-card__price">$9</p>
+        <button class="add-to-cart" type="button" data-item="Yoru’s Dimensional Delight">ADD TO CART</button>
+        <img class="item-card__product" src="assets/menu/kimbap.png" alt="Yoru’s Dimensional Delight">
+        <div class="item-card__agent"><img src="assets/menu/yoru.png" alt="Yoru"></div>
+      </article>
+
+      <article class="item-card card--chamber">
+        <h2 class="item-card__title">CHAMBER’S HEADHUNTER CROISSANT</h2>
+        <p class="item-card__ingredients">//  EGGS, BUTTER, SUGAR, SALT,
+      FLOUR, YEAST, MILK</p>
+        <p class="item-card__price">$9</p>
+        <button class="add-to-cart" type="button" data-item="Chamber’s Headhunter Croissant">ADD TO CART</button>
+        <img class="item-card__product" src="assets/menu/chamber-food.png" alt="Chamber’s Headhunter Croissant">
+        <div class="item-card__agent"><img src="assets/menu/chamber.png" alt="Chamber"></div>
+      </article>
+
+      <article class="item-card card--omen">
+        <h2 class="item-card__title">OMEN’S SHADOW MACARONS</h2>
+        <p class="item-card__ingredients">//  ALMOND FLOUR, POWDERED SUGAR,
+      EGG WHITES, GRANULATED SUGAR</p>
+        <p class="item-card__price">$9</p>
+        <button class="add-to-cart" type="button" data-item="Omen’s Shadow Macarons">ADD TO CART</button>
+        <img class="item-card__product" src="assets/menu/omen-food.png" alt="Omen’s Shadow Macarons">
+        <div class="item-card__agent"><img src="assets/menu/omen.png" alt="Omen"></div>
+      </article>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer__text">
+          <div class="footer__group">
+            <p>Visit Us!</p>
+            <p>3287 Wilshire Blvd B, Los Angeles, CA 90010</p>
+          </div>
+          <div class="footer__group">
+            <p>Follow us Online</p>
+            <div class="footer__social">
+              <a href="#" aria-label="TikTok"><img src="assets/shared/tiktok.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Twitter"><img src="assets/shared/twitter.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Instagram"><img src="assets/shared/instagram.svg" width="30" height="30" alt=""></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="js/scale.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

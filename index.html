@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valorant Cafe | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manjari:wght@700&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div class="page-scaler">
+    <div class="page home">
+
+      <!-- Hero -->
+      <header class="hero">
+        <img class="hero__bg" src="assets/home/hero-bg.png" alt="">
+        <div class="hero__nav-panel"></div>
+
+        <a class="logo" href="index.html" aria-label="Valorant Cafe home">
+          <span class="logo__img"><img src="assets/shared/logo.png" alt="Valorant Cafe logo"></span>
+        </a>
+
+        <nav class="hero__nav" aria-label="Main">
+          <a class="nav-btn nav-btn--menu" href="menu-drinks.html">MENU</a>
+          <a class="nav-btn nav-btn--about" href="about.html">ABOUT</a>
+          <a class="nav-btn nav-btn--contact" href="contact.html">CONTACT</a>
+        </nav>
+      </header>
+
+      <!-- Collage section -->
+      <img class="bg-shape" src="assets/home/background-shape.svg" width="1333" height="1843.5" alt="">
+      <img class="website-border" src="assets/home/website-border.svg" width="1411" height="3610" alt="">
+      <img class="player-card" src="assets/home/player-card.png" alt="">
+      <div class="clove-smoke"><img src="assets/home/clove-smoke.png" alt=""></div>
+      <div class="drink-shown">
+        <img src="assets/home/drink-shown.jpg" alt="Valorant Cafe drinks">
+      </div>
+
+      <!-- Carousel -->
+      <section class="carousel" aria-label="Cafe photos" aria-roledescription="carousel">
+        <div class="carousel__band"></div>
+        <div class="carousel__frame"></div>
+        <div class="carousel__viewport">
+          <img class="carousel__slide is-active" src="assets/home/food-tray.jpg" alt="Drinks and pastries from Valorant Cafe">
+          <img class="carousel__slide carousel__slide--game" src="assets/home/game.jpg" alt="Valorant Aces arcade game station">
+          <img class="carousel__slide carousel__slide--room" src="assets/home/room.jpg" alt="Inside the cafe, decorated with Valorant art">
+        </div>
+        <img class="carousel__border" src="assets/home/image-border.svg" width="907" height="730.067" alt="">
+        <button class="arrow arrow--left" type="button" aria-label="Previous photo">
+          <img src="assets/home/arrow.png" alt="">
+        </button>
+        <button class="arrow arrow--right" type="button" aria-label="Next photo">
+          <img src="assets/home/arrow.png" alt="">
+        </button>
+      </section>
+
+      <img class="killjoy" src="assets/home/killjoy.png" alt="Killjoy">
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer__text">
+          <div class="footer__group">
+            <p>Visit Us!</p>
+            <p>3287 Wilshire Blvd B, Los Angeles, CA 90010</p>
+          </div>
+          <div class="footer__group">
+            <p>Follow us Online</p>
+            <div class="footer__social">
+              <a href="#" aria-label="TikTok"><img src="assets/shared/tiktok.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Twitter"><img src="assets/shared/twitter.svg" width="30" height="30" alt=""></a>
+              <a href="#" aria-label="Instagram"><img src="assets/shared/instagram.svg" width="30" height="30" alt=""></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Clip shape for the drink photo (copied from assets/home/drink-mask.svg) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <clipPath id="drink-clip" clipPathUnits="userSpaceOnUse">
+      <path transform="translate(133.109 54.538)" d="M328.613 1404.58L233.403 1505.8L207.983 1525.21L177.017 1488.7V1452.18L28.1933 1314.45V1331.55L0 1297.82V0H252.815L300.882 30.9664H371.134L407.647 0H666.008V1297.82L640.588 1314.45L494.538 1452.18V1488.7L463.571 1525.21L328.613 1404.58Z"/>
+    </clipPath>
+  </svg>
+
+  <script src="js/scale.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

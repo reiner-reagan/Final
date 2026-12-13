@@ -1,0 +1,219 @@
+/* Menu pages: positions match the Figma "Menu Drinks" frame (1440 x 2642) */
+.menu-page {
+  height: 2642px;
+  background: #dd3b50;
+}
+.menu-page > * { position: absolute; }
+
+/* Decorative layers */
+.bg-shape {
+  left: 48px; top: 412.85px;
+  width: 1333px; height: 1829.82px;
+}
+.bg-shape--flipped { transform: scaleX(-1); }
+.menu-page--food .bg-shape { left: 54px; top: 414.85px; }
+.header-border { left: 15px; top: 13.51px; width: 1411px; height: 227.657px; pointer-events: none; }
+.website-border { left: 16px; top: 270.64px; width: 1409px; height: 2349.36px; pointer-events: none; }
+
+/* Title + tabs */
+.menu-title {
+  left: 563px; top: 343px;
+  width: 311px; height: 83px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #272727;
+  box-shadow: inset 0 0 11px 6px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 55px;
+  line-height: 1;
+  color: var(--white);
+}
+
+.menu-tabs { left: 543px; top: 451px; display: flex; gap: 72.3px; }
+.menu-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 137.697px; height: 39px;
+  border: 2px solid;
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px currentColor;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+/* Current tab = black outline, other tab = white outline */
+.menu-tab            { border-color: rgba(255, 255, 255, 0.9); -webkit-text-stroke-color: rgba(255, 255, 255, 0.9); }
+.menu-tab.is-current { border-color: rgba(0, 0, 0, 0.9);       -webkit-text-stroke-color: rgba(0, 0, 0, 0.9); }
+.menu-tab:not(.is-current):hover,
+.menu-tab:not(.is-current):focus-visible {
+  color: rgba(255, 255, 255, 0.9);
+  outline: none;
+}
+
+/* Item cards */
+.item-card {
+  width: 500px; height: 497px;
+  border-radius: 12px;
+  background: var(--red);
+  box-shadow: 0 0 18px 10px rgba(0, 0, 0, 0.25);
+}
+.item-card > * { position: absolute; }
+
+.item-card__title {
+  left: 33px; top: 27px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.2;
+  color: var(--white);
+}
+.item-card__ingredients {
+  left: 33px; top: 142px;
+  font-family: "Ruda", sans-serif;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--black);
+  white-space: pre;
+}
+.item-card__price {
+  left: 33px; top: 181px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.2;
+  color: #3c3c3c;
+}
+
+.add-to-cart {
+  left: 23px; top: 414px;
+  width: 233.637px; height: 57px;
+  border: 0;
+  border-radius: 10px;
+  background: #272727;
+  box-shadow: inset 0 0 11px 6px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-display);
+  font-size: 24px;
+  color: var(--white);
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.add-to-cart:hover,
+.add-to-cart:focus-visible { background: #3d3d3d; transform: translateY(-2px); }
+.add-to-cart.is-added { background: var(--black); }
+
+.item-card__product { object-fit: cover; pointer-events: none; }
+.item-card__agent { overflow: hidden; pointer-events: none; }
+.item-card__agent img { position: absolute; }
+
+/* Card 1: Sage */
+.card--sage { left: 138px; top: 526px; }
+.card--sage .item-card__title { width: 350px; }
+.card--sage .item-card__product { left: 317px; top: 0; width: 288px; height: 431px; }
+.card--sage .item-card__agent { left: 274px; top: 211px; width: 131px; height: 271px; }
+.card--sage .item-card__agent img { left: -65.22%; top: -10.49%; width: 252.46%; height: 110.5%; }
+
+/* Card 2: Brimstone */
+.card--brim { left: 784px; top: 526px; }
+.card--brim .item-card__title { width: 364px; }
+.card--brim .item-card__ingredients { top: 145px; }
+.card--brim .item-card__price { top: 196px; }
+.card--brim .item-card__product { left: 334px; top: 61px; width: 240px; height: 376px; }
+.card--brim .item-card__agent { left: 241px; top: 199px; width: 155px; height: 277px; }
+.card--brim .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Card 3: Gekko */
+.card--gekko { left: 138px; top: 1169px; }
+.card--gekko .item-card__title { top: 24px; width: 290px; }
+.card--gekko .item-card__ingredients { top: 138px; }
+.card--gekko .item-card__price { top: 211px; }
+.card--gekko .item-card__product { left: 302px; top: 55px; width: 198px; height: 359px; }
+.card--gekko .item-card__agent { left: 257px; top: 204px; width: 169px; height: 261px; }
+.card--gekko .item-card__agent img { left: -36.77%; top: 0; width: 169.82%; height: 100%; }
+
+/* Card 4: Fade */
+.card--fade { left: 784px; top: 1169px; }
+.card--fade .item-card__title { left: 38px; top: 24px; width: 383px; }
+.card--fade .item-card__ingredients { left: 38px; top: 138px; }
+.card--fade .item-card__price { left: 38px; top: 211px; }
+.card--fade .item-card__product { left: 324px; top: 80px; width: 225px; height: 360px; }
+.card--fade .item-card__agent { left: 241px; top: 165px; width: 182px; height: 306px; }
+.card--fade .item-card__agent img { left: -42.89%; top: -0.03%; width: 185.54%; height: 100.06%; }
+
+/* Card 5: Reyna */
+.card--reyna { left: 474px; top: 1796px; }
+.card--reyna .item-card__title { top: 29px; width: 315px; }
+.card--reyna .item-card__ingredients { top: 196px; }
+.card--reyna .item-card__price { top: 256px; }
+.card--reyna .item-card__product { left: 324px; top: 64px; width: 251px; height: 369px; }
+.card--reyna .item-card__agent { left: 273px; top: 135px; width: 193px; height: 348px; }
+.card--reyna .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.menu-page .footer { left: 33px; top: 2394px; }
+
+/* ---------- Food page ---------- */
+.menu-page--food .item-card__title { color: var(--black); }
+.menu-page--food .item-card__ingredients { color: var(--white); }
+.menu-page--food .footer { top: 2397px; }
+
+/* Card 1: Clove */
+.card--clove { left: 138px; top: 526px; }
+.card--clove .item-card__title { top: 30px; width: 318px; }
+.card--clove .item-card__ingredients { top: 193px; }
+.card--clove .item-card__price { top: 250px; }
+.card--clove .item-card__product {
+  left: 154.23px; top: 228.85px;
+  width: 325.552px; height: 166.123px;
+  transform: rotate(1.01deg);
+}
+.card--clove .item-card__agent { left: 370px; top: 92px; width: 173px; height: 327px; }
+.card--clove .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Card 2: Jett */
+.card--jett { left: 784px; top: 526px; }
+.card--jett .item-card__title { top: 29px; width: 283px; }
+.card--jett .item-card__ingredients { top: 276px; }
+.card--jett .item-card__price { top: 350px; }
+.card--jett .item-card__product { left: 275px; top: -26px; width: 300px; height: 257px; }
+.card--jett .item-card__agent { left: 289px; top: 115px; width: 203px; height: 356px; }
+.card--jett .item-card__agent img { left: -69.42%; top: -8.75%; width: 210.31%; height: 108.75%; }
+
+/* Card 3: Yoru */
+.card--yoru { left: 138px; top: 1169px; }
+.card--yoru .item-card__title { top: 26px; width: 349px; }
+.card--yoru .item-card__ingredients { left: 26px; top: 190px; }
+.card--yoru .item-card__price { left: 26px; top: 253px; }
+.card--yoru .item-card__product { left: 311px; top: -17px; width: 292px; height: 250px; }
+.card--yoru .item-card__agent { left: 282px; top: 140px; width: 218px; height: 334px; }
+.card--yoru .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Card 4: Chamber */
+.card--chamber { left: 784px; top: 1169px; }
+.card--chamber .item-card__title { left: 26px; top: 26px; width: 370px; }
+.card--chamber .item-card__ingredients { left: 26px; top: 189px; }
+.card--chamber .item-card__price { left: 26px; top: 253px; }
+.card--chamber .item-card__product { left: 321px; top: 56px; width: 245px; height: 227px; }
+.card--chamber .item-card__agent { left: 305px; top: 126px; width: 139px; height: 345px; }
+.card--chamber .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Card 5: Omen */
+.card--omen { left: 474px; top: 1796px; }
+.card--omen .item-card__title { left: 26px; top: 17px; width: 360px; }
+.card--omen .item-card__ingredients { left: 23px; top: 133px; }
+.card--omen .item-card__price { top: 181px; }
+.card--omen .item-card__product { left: 164px; top: 191px; width: 242px; height: 200px; }
+.card--omen .item-card__agent { left: 316px; top: 85px; width: 223px; height: 358px; }
+.card--omen .item-card__agent img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Slightly larger Clove and Chamber (grow upward from their feet) */
+.card--clove .item-card__agent,
+.card--chamber .item-card__agent {
+  transform: scale(1.15);
+  transform-origin: center bottom;
+}
