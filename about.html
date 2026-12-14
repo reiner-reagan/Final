@@ -15,27 +15,31 @@
   <div class="page-scaler">
     <div class="page about-page">
 
-      <!-- Header -->
-      <header class="site-header">
-        <a class="logo logo--subpage" href="index.html" aria-label="Valorant Cafe home">
-          <span class="logo__img"><img src="assets/shared/logo.png" alt="Valorant Cafe logo"></span>
-        </a>
-        <nav class="site-header__nav" aria-label="Main">
-          <a class="nav-btn nav-btn--small" href="menu-drinks.html">MENU</a>
-          <a class="nav-btn nav-btn--small" href="about.html" aria-current="page">ABOUT</a>
-          <a class="nav-btn nav-btn--small" href="contact.html">CONTACT</a>
-        </nav>
-        <a class="cart-link" href="cart.html" aria-label="Shopping cart">
-          <img src="assets/menu/cart-icon.png" alt="">
-        </a>
-      </header>
-      <img class="header-border" src="assets/menu/header-border.svg" width="1411" height="227.657" alt="">
+      <!-- Top part: held in place while the red box slides over it (js/about.js) -->
+      <div class="about-top">
+        <!-- Header -->
+        <header class="site-header">
+          <a class="logo logo--subpage" href="index.html" aria-label="Valorant Cafe home">
+            <span class="logo__img"><img src="assets/shared/logo.png" alt="Valorant Cafe logo"></span>
+          </a>
+          <nav class="site-header__nav" aria-label="Main">
+            <a class="nav-btn nav-btn--small" href="menu-drinks.html">MENU</a>
+            <a class="nav-btn nav-btn--small" href="about.html" aria-current="page">ABOUT</a>
+            <a class="nav-btn nav-btn--small" href="contact.html">CONTACT</a>
+          </nav>
+          <a class="cart-link" href="cart.html" aria-label="Shopping cart">
+            <img src="assets/menu/cart-icon.png" alt="">
+          </a>
+        </header>
+        <img class="header-border" src="assets/menu/header-border.svg" width="1411" height="227.657" alt="">
 
-      <!-- Banner -->
-      <img class="banner-bg" src="assets/about/banner-bg.jpg" alt="">
-      <img class="poster" src="assets/about/poster.jpg" alt="Valorant Pop-Up Cafe poster: June 1–30, 8:00 AM – 1:00 AM at About Time Cafe, 3287 Wilshire Blvd B, Los Angeles">
+        <!-- Banner -->
+        <img class="banner-bg" src="assets/about/banner-bg.jpg" alt="">
+        <img class="poster" src="assets/about/poster.jpg" alt="Valorant Pop-Up Cafe poster: June 1–30, 8:00 AM – 1:00 AM at About Time Cafe, 3287 Wilshire Blvd B, Los Angeles">
 
-      <img class="website-border" src="assets/about/website-border.svg" width="1409" height="2752" alt="">
+        <!-- Page frame: stays still with the banner -->
+        <img class="website-border" src="assets/about/website-border.svg" width="1409" height="2752" alt="">
+      </div>
 
       <!-- Red info panel -->
       <div class="info-panel"></div>
@@ -70,9 +74,9 @@
           <div class="footer__group">
             <p>Follow us Online</p>
             <div class="footer__social">
-              <a href="#" aria-label="TikTok"><img src="assets/shared/tiktok.svg" width="30" height="30" alt=""></a>
-              <a href="#" aria-label="Twitter"><img src="assets/shared/twitter.svg" width="30" height="30" alt=""></a>
-              <a href="#" aria-label="Instagram"><img src="assets/shared/instagram.svg" width="30" height="30" alt=""></a>
+              <a href="https://www.tiktok.com/@omniyt69/video/7379325660528905479?q=laughing%20cat%20audio&amp;t=1797208473925" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)"><img src="assets/shared/tiktok.svg" width="30" height="30" alt=""></a>
+              <a href="https://youtu.be/dQw4w9WgXcQ?si=HZXEAMTomrZFRuil" target="_blank" rel="noopener" aria-label="Twitter (opens in a new tab)"><img src="assets/shared/twitter.svg" width="30" height="30" alt=""></a>
+              <a href="https://www.instagram.com/abouttimecafe?utm_source=ig_web_button_share_sheet&amp;gwpx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><img src="assets/shared/instagram.svg" width="30" height="30" alt=""></a>
             </div>
           </div>
         </div>
@@ -83,6 +87,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script src="js/scale.js"></script>
+  <script src="js/music.js"></script>
   <script src="js/cart.js"></script>
   <script src="js/about.js"></script>
 </body>

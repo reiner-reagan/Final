@@ -104,7 +104,7 @@ img { display: block; max-width: none; }
 .site-header__nav .nav-btn { position: relative; }
 .cart-link {
   position: absolute;
-  left: 1283px; top: 77px;
+  left: 1235px; top: 77px; /* moved left from 1283px to clear the music button */
   width: 96px; height: 96px;
   transition: transform 0.15s ease;
 }
@@ -138,6 +138,44 @@ img { display: block; max-width: none; }
   70% { transform: scale(0.95) rotate(3deg); }
 }
 .cart-link.is-bumped { animation: cart-bump 0.45s ease; }
+
+/* Music on/off button (added by js/music.js), pinned to the top-right corner */
+.music-toggle {
+  position: fixed;
+  top: 16px; right: 16px;
+  z-index: 50;
+  width: 52px; height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 2px solid var(--cream);
+  border-radius: 50%;
+  background: #272727;
+  color: var(--cream);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.music-toggle svg { width: 26px; height: 26px; }
+.music-toggle:hover,
+.music-toggle:focus-visible { transform: scale(1.08); outline: none; }
+.music-toggle:focus-visible { box-shadow: 0 0 0 3px var(--red), 0 4px 12px rgba(0, 0, 0, 0.35); }
+.music-toggle.is-on { background: var(--red); color: var(--white); }
+.music-toggle.is-on .wave { animation: music-wave 1.2s ease-in-out infinite; }
+.music-toggle.is-on .wave--2 { animation-delay: 0.2s; }
+@keyframes music-wave { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) {
+  .music-toggle.is-on .wave { animation: none; }
+}
+
+/* The YouTube player itself is kept out of sight; only its sound is used */
+.music-player {
+  position: fixed;
+  left: -10000px; top: 0;
+  width: 200px; height: 200px;
+  pointer-events: none;
+}
 
 /* Footer */
 .footer {

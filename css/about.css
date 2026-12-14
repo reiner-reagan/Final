@@ -5,6 +5,11 @@
 }
 .about-page > * { position: absolute; }
 
+/* Top part (header + banner), held still by js/about.js while the page slides over it */
+.about-top { left: 0; top: 0; width: 1440px; height: 1068px; will-change: transform; }
+.about-top > * { position: absolute; }
+
+
 .header-border { left: 15px; top: 13.51px; width: 1411px; height: 227.657px; pointer-events: none; }
 
 /* Banner */
@@ -28,7 +33,8 @@
   width: 1383px; height: 1603px;
   border-radius: 19px;
   background: var(--red);
-  box-shadow: inset 0 0 30px 13px rgba(0, 0, 0, 0.25);
+  /* inner shading from the design + an outer shadow as it slides over the banner */
+  box-shadow: inset 0 0 30px 13px rgba(0, 0, 0, 0.25), 0 -6px 30px rgba(0, 0, 0, 0.35);
 }
 
 /* Dark label box (same style as the menu title) */

@@ -44,3 +44,28 @@
   // The page is shrunk with CSS zoom on small screens; tell Leaflet to re-measure.
   window.addEventListener("resize", function () { map.invalidateSize(); });
 })();
+
+// The top part (header + banner) scrolls normally until its bottom edge reaches
+// the bottom of the window, then holds still while the red box slides over it.
+(function () {
+  var top = document.querySelector(".about-top");
+  var TOP_HEIGHT = 1068;
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    // The page may be shrunk (see scale.js), so convert screen pixels to page pixels
+    var scale = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--scale")) || 1;
+    var scrolled = window.scrollY / scale;
+    var windowHeight = window.innerHeight / scale;
+    var holdFrom = Math.max(0, TOP_HEIGHT - windowHeight); // when the bottom edge lines up
+    var offset = Math.min(Math.max(0, scrolled - holdFrom), TOP_HEIGHT);
+    top.style.transform = "translateY(" + offset + "px)";
+  }
+
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();

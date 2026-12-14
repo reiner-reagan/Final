@@ -231,3 +231,25 @@
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
+
+/* ---------- Cards slide in when the page loads ----------
+   Left column from the left, right column from the right,
+   the centred bottom card rises from below. Rows come in one after another. */
+@keyframes card-from-left  { from { opacity: 0; transform: translateX(-700px); } }
+@keyframes card-from-right { from { opacity: 0; transform: translateX(700px); } }
+@keyframes card-from-below { from { opacity: 0; transform: translateY(300px); } }
+
+.item-card { animation: 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards; } /* "backwards" keeps cards hidden until their turn, then lets go */
+
+.card--sage, .card--gekko, .card--clove, .card--yoru     { animation-name: card-from-left; }
+.card--brim, .card--fade, .card--jett, .card--chamber    { animation-name: card-from-right; }
+.card--reyna, .card--omen                                { animation-name: card-from-below; }
+
+/* Row 1, row 2, row 3 */
+.card--sage, .card--brim, .card--clove, .card--jett      { animation-delay: 0.1s; }
+.card--gekko, .card--fade, .card--yoru, .card--chamber   { animation-delay: 0.3s; }
+.card--reyna, .card--omen                                { animation-delay: 0.5s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .item-card { animation: none; }
+}

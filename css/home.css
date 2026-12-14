@@ -5,7 +5,15 @@
 .hero > * { position: absolute; }
 
 /* Hero */
-.hero { left: 0; top: 0; width: 1440px; height: 756px; }
+.hero { left: 0; top: 0; width: 1440px; height: 756px; will-change: transform; }
+
+/* Red sheet that scrolls up over the hero (hero is held in place by js/home.js) */
+.home-cover {
+  left: 0; top: 756px;
+  width: 1440px; height: 3658px;
+  background: var(--red);
+  box-shadow: 0 -14px 28px rgba(0, 0, 0, 0.35);
+}
 .hero__bg { inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero__nav-panel {
   left: 1096px; top: 291px;
@@ -123,7 +131,6 @@
   width: 95px; height: 95px;
   border-radius: 10px;
   object-fit: cover;
-  box-shadow: inset 0 0 4px 0 rgba(0, 0, 0, 0.25);
 }
 .arrow--left  { left: 96px; }
 .arrow--left img  { left: 3px; transform: scaleX(-1); }
@@ -131,3 +138,25 @@
 .arrow--right img { left: 18px; }
 
 .home .footer { top: 4154px; }
+
+/* ---------- Slide-in on scroll (classes added by js/home.js) ---------- */
+.js-slide .player-card,
+.js-slide .drink-shown,
+.js-slide .killjoy,
+.js-slide .clove-smoke {
+  opacity: 0;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.9s ease;
+}
+.js-slide .player-card,
+.js-slide .drink-shown { transform: translateX(-700px); }
+.js-slide .killjoy { transform: translateX(700px); transition-delay: 0.15s; }
+.js-slide .clove-smoke { transform: translateX(-900px); transition-duration: 1.2s; }
+
+.js-slide .is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js-slide .player-card,
+  .js-slide .drink-shown,
+  .js-slide .killjoy,
+  .js-slide .clove-smoke { opacity: 1; transform: none; transition: none; }
+}

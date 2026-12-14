@@ -142,3 +142,37 @@
 .contact-form__submit:focus-visible { background: #9c1c29; transform: translateY(-2px); outline: none; }
 
 .contact-page .footer { left: 34px; top: 1302px; }
+
+/* ---------- Entrance animation when the page loads ----------
+   Title drops in, the card rises into place, the red frame snaps on,
+   then the form's parts fade up one after another.
+   "backwards" keeps each piece hidden until its turn, then lets go. */
+@keyframes contact-drop   { from { opacity: 0; transform: translateY(-120px); } }
+@keyframes contact-rise   { from { opacity: 0; transform: translateY(160px) scale(0.94); } }
+@keyframes contact-lockon { from { opacity: 0; transform: scale(1.08); } }
+@keyframes contact-fadeup { from { opacity: 0; transform: translateY(24px); } }
+@keyframes contact-draw   { from { width: 0; } }
+
+.contact-title { animation: contact-drop 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s backwards; }
+
+.form-card,
+.contact-form { animation: contact-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s backwards; }
+
+.form-border { animation: contact-lockon 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.95s backwards; }
+
+.contact-form__intro,
+.contact-form__row,
+.contact-form__fields > .field,
+.contact-form__actions { animation: contact-fadeup 0.6s ease-out backwards; }
+.contact-form__intro            { animation-delay: 0.8s; }
+.contact-form__row              { animation-delay: 0.95s; }
+.contact-form__fields > .field  { animation-delay: 1.1s; }
+.contact-form__actions          { animation-delay: 1.25s; }
+
+.contact-form__accent { animation: contact-draw 0.5s ease-out 1s backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-title, .form-card, .contact-form, .form-border,
+  .contact-form__intro, .contact-form__row, .contact-form__fields > .field,
+  .contact-form__actions, .contact-form__accent { animation: none; }
+}
